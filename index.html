@@ -1,0 +1,204 @@
+<!-- Valdez Romero Sebastian Alejandro
+     06IDPRMA
+     FRONTEND -->
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreamZone</title>
+
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- CONTENEDOR LOGIN -->
+    <div id="contenedor-login">
+        <div class="login-box">
+            <h1>StreamZone</h1>
+            <p>Inicia sesión para continuar</p>
+
+            <form id="form-login">
+                <label for="txt-usuario">Usuario o correo electrónico:</label>
+                <input id="txt-usuario" type="text" class="form-control" placeholder="admin">
+
+                <label for="txt-password" class="mt-3">Contraseña:</label>
+                <input id="txt-password" type="password" class="form-control" placeholder="12345">
+
+                <button type="submit" class="btn btn-danger w-100 mt-4">
+                    Ingresar
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- CONTENEDOR APLICACIÓN PRINCIPAL -->
+    <div id="contenedor-app">
+
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+            <div class="container">
+
+                <a class="navbar-brand fw-bold" href="#">StreamZone</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menuNavbar">
+                    <ul class="navbar-nav ms-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">Inicio</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#peliculas">Películas</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Series</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Mi Lista</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <button id="btn-salir" class="btn btn-outline-light ms-lg-3 mt-2 mt-lg-0">
+                                Cerrar Sesión
+                            </button>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+
+        <header class="container-fluid bg-dark text-white text-center py-5">
+            <div class="container">
+                <h1 class="display-4 fw-bold">Bienvenido a StreamZone</h1>
+
+                <p class="lead">
+                    Disfruta tus películas y series favoritas en un solo lugar.
+                </p>
+
+                <button id="btn-ver-ahora" class="btn btn-danger btn-lg">
+                    Ver Ahora
+                </button>
+            </div>
+        </header>
+
+        <section id="peliculas" class="container my-5">
+
+            <h2 class="text-white mb-4">
+                Películas Populares
+            </h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-3 col-sm-6">
+                    <div class="card bg-dark text-white h-100">
+                        <img src="img/interstelar.jpg" class="card-img-top" alt="Interestelar">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Interestelar</h5>
+                            <p class="card-text">Ciencia ficción y aventura espacial.</p>
+
+                            <button class="btn btn-danger btn-lista">
+                                Agregar a Mi Lista
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6">
+                    <div class="card bg-dark text-white h-100">
+                        <img src="img/Batman.jpg" class="card-img-top" alt="Batman">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Batman</h5>
+                            <p class="card-text">Acción y superhéroes.</p>
+
+                            <button class="btn btn-danger btn-lista">
+                                Agregar a Mi Lista
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6">
+                    <div class="card bg-dark text-white h-100">
+                        <img src="img/Avengers.jpg" class="card-img-top" alt="Avengers">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Avengers</h5>
+                            <p class="card-text">Universo Marvel y acción.</p>
+
+                            <button class="btn btn-danger btn-lista">
+                                Agregar a Mi Lista
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6">
+                    <div class="card bg-dark text-white h-100">
+                        <img src="img/Joker.jpg" class="card-img-top" alt="Joker">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Joker</h5>
+                            <p class="card-text">Drama psicológico.</p>
+
+                            <button class="btn btn-danger btn-lista">
+                                Agregar a Mi Lista
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <footer class="bg-black text-white text-center py-3">
+            <p class="mb-0">
+                © 2026 StreamZone - Todos los derechos reservados
+            </p>
+        </footer>
+
+    </div>
+
+    <!-- MODAL -->
+    <div class="modal fade" id="modalMensaje" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Mensaje</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body" id="mensajeModal">
+                    Mensaje
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                        Cerrar
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
